@@ -1,6 +1,7 @@
 
 1. 根据UILabel中文字的长度设置UILabel长度
-`
+
+` 
     CGRect tipsFrame = _tipsLabel.frame;
     NSString *tips = IntlLocalizedString(@"I have read the user agreement", nil);
     CGSize size = [tips sizeWithFont:_tipsLabel.font constrainedToSize:
