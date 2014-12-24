@@ -7,12 +7,14 @@ self.musicShareStr = [NSString stringWithFormat:@"https://twitter.com/intent/twe
 
 cookie清除 
 ```
-            NSHTTPCookie *cookie;
-            NSHTTPCookieStorage *storage = [NSHTTPCookieStorage sharedHTTPCookieStorage];
-            for (cookie in [storage cookies])
-            {
-                [storage deleteCookie:cookie];
-            }
+NSHTTPCookie *cookie;
+NSHTTPCookieStorage *storage = [NSHTTPCookieStorage sharedHTTPCookieStorage];
+for (cookie in [storage cookies])
+{
+     [storage deleteCookie:cookie];
+}
 ```
  缓存  清除
-            [[NSURLCache sharedURLCache] removeAllCachedResponses];
+```
+ [[NSURLCache sharedURLCache] removeAllCachedResponses];
+```
