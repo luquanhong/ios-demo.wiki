@@ -12,10 +12,20 @@
 3. 将Architectures build设置改为“Standard Architectures (including 64-bit)
 
 4. mach-o是Mach Object的缩写，是OS X/iOS系统上可执行文件，目标文件，动态库，coredump的文件格式。
+
 otool -h file  
 magic:“魔数”，用来标示该文件是32bit还是64bit,其中0xFEEDFACE表示32bit，0xFEEDFACF表示64bit。占4个字节。
 
 
+5. 根据上述改变，官方文档 64-Bit Transition Guide for Cocoa Touch给出如下7步:
+
+_*     不要将长整型long赋值给整型int (64-bit上会导致数据丢失)_
+_*     不要将指针类型pointer赋值给整型int (64-bit导致地址数据丢失)_
+_*     留意数值计算(掩码计算,无符号整数和有符号整数同时使用等)_
+_*     留意对齐方法带来的变化_
+_*     32-bit到64-bit之间数据转化(通过网络传递的用户数据，可能同时存在于32-bit和64-bit的环境下)_
+_*     重写汇编代码_
+_*     不要在可变参数方法和不可变参数方法之前进行强制转化_
 
 
 
