@@ -10,3 +10,13 @@
 2. 将你的项目设置改换到支持iOS6或更高。如果你的iOS版本低于6，你无法生成64位的app
 
 3. 将Architectures build设置改为“Standard Architectures (including 64-bit)
+
+
+
+
+
+
+
+
+参考：
+[iOS应用如何实现64位的支持](http://www.codeceo.com/article/ios-64-bit.html)
