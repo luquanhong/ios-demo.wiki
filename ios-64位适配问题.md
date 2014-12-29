@@ -11,6 +11,9 @@
 
 3. 将Architectures build设置改为“Standard Architectures (including 64-bit)
 
+4. mach-o是Mach Object的缩写，是OS X/iOS系统上可执行文件，目标文件，动态库，coredump的文件格式。
+otool -h file  
+magic:“魔数”，用来标示该文件是32bit还是64bit,其中0xFEEDFACE表示32bit，0xFEEDFACF表示64bit。占4个字节。
 
 
 
