@@ -1,8 +1,6 @@
 要求：
 *     Xcode 5.0.1开始支持编译32-bit和64-bit的Binary；
-
 *     同时支持32-bit和64-bit，我们需要选择的minimum deployment target为 iOS 5.1.1；
-
 *     64-bit的Binary必须运行在支持64-bit的CPU上，并且最小的OS版本要求是 7.0.3；
 
 
